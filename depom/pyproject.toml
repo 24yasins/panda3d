@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "depom"
+version = "0.1.0"
+description = "Basit PySide6 + SQLite depo uygulaması"
+authors = [{name = "Depo"}]
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6",
+    "SQLAlchemy>=2.0",
+    "python-dateutil",
+]
+
+[project.scripts]
+depom = "depom.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
