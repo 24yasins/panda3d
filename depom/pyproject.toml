@@ -12,6 +12,9 @@ dependencies = [
     "PySide6",
     "SQLAlchemy>=2.0",
     "python-dateutil",
+    "fastapi",
+    "uvicorn[standard]",
+    "jinja2",
 ]
 
 [project.scripts]
